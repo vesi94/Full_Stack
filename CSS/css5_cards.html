@@ -1,0 +1,103 @@
+<html>
+
+<head>
+    <style>
+        .main {
+            width: 80%;
+            margin: auto;
+        }
+
+        .sub-image {
+            width: 100%;
+        }
+
+        .card {
+            margin-top: 20px;
+            width: 30%;
+            border: 2px solid black;
+            border-radius: 30px;
+            overflow: hidden;
+        }
+
+        .mb {
+            margin-bottom: 10px;
+        }
+
+        .image {
+            width: 100%;
+        }
+
+        .ch {
+            height: 40%;
+        }
+
+        .text-blue {
+            color: blue;
+        }
+
+        .rounded {
+            width: 100px;
+            height: 1cm;
+            border-radius: 50%;
+        }
+
+        .center {
+            text-align: center;
+        }
+
+        .img-container {
+            display: flex;
+            justify-content: space-between;
+            gap: 10px;
+            margin-top: 20px;
+        }
+
+        .container-image {
+            border: 1px solid black;
+        }
+    </style>
+
+</head>
+
+<body>
+    <div class="main">
+        <h1>Cards</h1>
+        <img src="images/1.jpg" class="sub-image mb">
+
+        <div class="card">
+            <img src="images/2.jpg" class="sub-image ch">
+            <h3>Dev Ops Course zero to hero</h3>
+            <h2 class="text-blue"><del>Rs 10,000</del> 6000INR</h2>
+            <p>Jenkins,Docker,Kubernetes,CI/CD pipeline</p>
+            <ul>
+                <li>Jenkins</li>
+                <li>Docker</li>
+                <li>Kubernetes</li>
+                <li>CI/CD pipeline</li>
+            </ul>
+
+
+        </div>
+        <div class="center">
+            <img src="images/1.jpg" class="rounded">
+
+        </div>
+        <div class="center">
+            <img src="images/2.jpg" class="rounded">
+
+        </div>
+        <div class="img-container">
+            <img src="images/1.jpg" width="150px" class="container-image">
+            <img src="images/1.jpg" width="150px" class="container-image">
+            <img src="images/1.jpg" width="150px" class="container-image">
+            <img src="images/1.jpg" width="150px" class="container-image">
+            <img src="images/1.jpg" width="150px" class="container-image">
+            <img src="images/1.jpg" width="150px" class="container-image">
+            <img src="images/1.jpg" width="150px" class="container-image">
+        </div>
+
+
+    </div>
+</body>
+
+</html>
